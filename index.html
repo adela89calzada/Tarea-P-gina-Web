@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        *{margin: 0; font-family: Arial, Helvetica, sans-serif;}
+        header{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: sticky;
+            background-image: url(8156738.jpg);
+            background-size: 100% 100%;
+            height: 150px; widht: 100%;
+        }   
+        nav{
+            display: flex;
+            justify-content: space-around;
+            background-color: rgb(71, 142, 183);
+        }
+        nav li {display: inline-block; padding: 10px;}
+        section{ display:flex}
+        #sec1{  flex-direction: column;
+                background: linear-gradient(135deg, #8e2de2, #4a00e0);
+                padding: 20px;}
+        #sec1 h3 {width: 100%;
+                text-align: center;
+                margin-bottom: 20px;
+                color: beige;}
+        #sec1 .contenido{
+                display: flex;
+                width: 100%;}
+        #sec1 .texto, #sec1 .imagen{
+                width: 50%;
+                padding: 10px;
+                }
+        #sec1 .imagen img{
+                width: 100%;
+                height: auto;
+                }
+        #sec2{
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+                }
+        #sec2 h3{
+            width: 100%;
+            text-align: center;
+            margin-bottom: 20px;
+                }
+        #sec2 .artistas{
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            }
+        #sec2 article{
+            text-align: center;
+            } 
+        article img {display: inline-block; width: 150px;border-radius: 100px;}
+        article p {font-size: 14px; font-weight: bold;}
+        footer{ display: flex;
+                justify-content: center;
+                background-color: lightgrey;
+                padding: 5px;}
+        footer div {display: inline-block; padding: 10px; text-align: center;}
+        footer h4 {font-size: 12px;}
+        footer p {font-size: 11px;}
+        .titulo{ color: rgb(70, 3, 70); }
+        nav a { text-decoration: none; 
+                color: rgb(70, 3, 70);}
+        nav a:hover { color: rgb(220, 23, 217); font-weight: bold;} 
+        @media only screen and (max-width: 600px) {
+
+    /* NAV */
+    nav{
+        display: block;
+        text-align: center;
+    }
+
+    nav li{
+        display: block;
+    }
+
+    nav a{
+        display: block;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    /* SECCIÓN 1: QUIÉNES SOMOS */
+    #sec1 .contenido{
+        flex-direction: column;
+    }
+
+    #sec1 .imagen,
+    #sec1 .texto{
+        width: 100%;
+    }
+
+    /* SECCIÓN 2: ARTISTAS */
+    #sec2 .artistas{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #sec2 article{
+        margin-bottom: 20px;
+    }
+
+}   
+    </style>
+</head>
+<body>
+    <header>
+        <div style="text-align: center; color: white;">
+        <h1>Electro</h1>
+        <h2>Festival</h2>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="">Inicio</a></li>
+            <li><a href="">Quienes somos</a></li>
+            <li><a href="">Artistas</a></li>
+            <li><a href="">Contacto</a></li>
+        </ul>
+    </nav>
+    <section id="sec1">
+        <h3 class="titulo">Quienes somos</h3>
+        <div class="contenido">
+            <div class="imagen">
+                <img id="imagen" src="fiesta.webp" alt="Fiesta">
+            </div>
+            <div class="texto">
+                <p>Electro Festival es un evento musical donde la electrónica y la energía del público se fusionan para crear una experiencia única. Artistas nacionales e internacionales convierten cada edición en una celebración de música, baile y diversión.</p>
+            </div>
+        </div>
+    </section>
+    <section id="sec2">
+        <h3 class="titulo">Artistas invitados</h3>
+        <div class="artistas">
+            <article>
+                <img src="Carlos-Jean.jpg" alt="Carlos Jean">
+                <p>Carlos Jean</p>
+            </article>
+            <article>
+                <img src="Steve-Aoki.jpg" alt="Steve Aoki">
+                <p>Steve Aoki</p>
+            </article>
+            <article>
+                <img src="paquirrin.jpg" alt="Paquirrín">
+                <p>Paquirrín</p>
+            </article>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <h4>Enlaces</h4>
+            <p><a href="">Facebook</a> <a href="">Twitter</a> <a href="">Instagram</a></p>
+        </div>
+        <div>
+            <h4>Estamos en</h4>
+            <p>Avda. Mediterráneo <br> 13370 Calzada de Calatrava</p>
+        </div>
+        <div>
+            <h4>Email</h4>
+            <p>contacto@electrofestival.com</p>
+        </div>
+    </footer>   
+</body>
+</html>
